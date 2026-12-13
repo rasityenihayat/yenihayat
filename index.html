@@ -62,14 +62,23 @@ form input,form select,form textarea{display:block;width:100%;margin-top:6px;pad
 .contact button{border:0;cursor:pointer;font:inherit;font-weight:600}
 .btn.alt2{background:transparent;color:var(--brand-ink);border:2px solid var(--brand-ink)}
 #msg{margin:14px 0 0;min-height:1.4em}
-@media (max-width:800px){.hero{grid-template-columns:1fr;padding-top:24px}.grid{grid-template-columns:1fr}.contact{padding:28px 22px}.f2{grid-template-columns:1fr}}
+nav{display:flex;gap:22px;align-items:center}
+nav a:not(.btn){text-decoration:none;color:var(--muted);font-weight:600}
+nav a:not(.btn):hover{color:var(--ink)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:12px 0 0;color:var(--muted)}
+section>p{color:var(--muted)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding-top:24px}
+.foot nav{gap:18px;flex-wrap:wrap}
+@media (max-width:800px){.hero{grid-template-columns:1fr;padding-top:24px}.grid{grid-template-columns:1fr}.contact{padding:28px 22px}.f2{grid-template-columns:1fr}header nav a:not(.btn){display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
 <a class="logo" href="#top">YeniHayat</a>
-<a class="btn alt" href="#iletisim">Teklif al</a>
+<nav aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl çalışır</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a class="btn alt" href="#iletisim">Teklif al</a></nav>
 </header>
 
 <main id="top">
@@ -97,7 +106,7 @@ form input,form select,form textarea{display:block;width:100%;margin-top:6px;pad
 </div>
 </div>
 
-<section>
+<section id="hizmetler">
 <h2>Patronun ihtiyacı olan üç şey</h2>
 <div class="grid">
 <div class="card"><h3>Anlık üretim takibi</h3><p>Hangi hatta kaç adet üretildi, hedefin neresindesiniz, tek bakışta görün.</p></div>
@@ -125,6 +134,26 @@ form input,form select,form textarea{display:block;width:100%;margin-top:6px;pad
 </ol>
 </section>
 
+<section id="hakkimizda">
+<h2>Hakkımızda</h2>
+<p>YeniHayat, üretim yapan işletmelerin makine, vardiya, fire ve duruş verilerini kâğıttan ve dağınık Excel dosyalarından kurtarıp tek bir yerde toplamak için kuruldu.</p>
+<p>Amacımız karmaşık ve pahalı yazılımlar satmak değil. İşletmenizin kendi Google hesabında çalışan, çalışanlarınızın kolayca kullandığı ve yöneticinin telefondan okuyabildiği sade bir sistem kurmak.</p>
+<div class="grid">
+<div class="card"><h3>Sade çözüm</h3><p>Yeni program öğretmek yerine herkesin bildiği araçlar üzerinde çalışırız.</p></div>
+<div class="card"><h3>Veriniz sizde</h3><p>Kayıtlar sizin Google hesabınızda tutulur ve her zaman size aittir.</p></div>
+<div class="card"><h3>Kurulumdan sonra da yanınızda</h3><p>Eğitim veririz, ihtiyaçlarınız değiştikçe sistemi birlikte geliştiririz.</p></div>
+</div>
+</section>
+
+<section id="sss">
+<h2>Sık sorulan sorular</h2>
+<details><summary>Kurulum ne kadar sürer?</summary><p>İşletmenizin yapısına ve takip edilecek verilere göre değişir. İlk görüşmede net bir süre paylaşırız.</p></details>
+<details><summary>Verilerim kimde kalır?</summary><p>Sistem sizin Google hesabınızda kurulur. Veriler size aittir, istediğiniz zaman erişir ve indirebilirsiniz.</p></details>
+<details><summary>Çalışanlarım kullanabilir mi?</summary><p>Kayıt girişi telefondan ya da bilgisayardan basit formlarla yapılır. Çalışanlarınıza kullanım eğitimi veririz.</p></details>
+<details><summary>Fiyat nasıl belirleniyor?</summary><p>Makine sayısına ve istediğiniz raporlara göre belirlenir. Aşağıdaki formu doldurun, size teklif iletelim.</p></details>
+<details><summary>Hangi işletmeler için uygun?</summary><p>Plastik, metal, tekstil, mobilya ve ambalaj gibi makineyle üretim yapan tüm işletmeler için uygundur.</p></details>
+</section>
+
 <section id="iletisim">
 <div class="contact">
 <h2>Fiyat teklifi alın</h2>
@@ -149,7 +178,13 @@ form input,form select,form textarea{display:block;width:100%;margin-top:6px;pad
 </section>
 </main>
 
-<footer>© YeniHayat. Tüm hakları saklıdır.</footer>
+<footer>
+<div class="foot">
+<div><a class="logo" href="#top">YeniHayat</a><br>Üretim takip ve raporlama sistemi</div>
+<nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
+</div>
+<p style="margin-top:20px">© YeniHayat. Tüm hakları saklıdır.</p>
+</footer>
 </div>
 <script>
 var WA='905000000000',MAIL='info@yenihayat.com';
@@ -166,5 +201,3 @@ f.addEventListener('click',function(e){
 </script>
 </body>
 </html>
-
-
