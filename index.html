@@ -62,6 +62,9 @@ form input,form select,form textarea{display:block;width:100%;margin-top:6px;pad
 .contact button{border:0;cursor:pointer;font:inherit;font-weight:600}
 .btn.alt2{background:transparent;color:var(--brand-ink);border:2px solid var(--brand-ink)}
 #msg{margin:14px 0 0;min-height:1.4em}
+.brand{display:flex;flex-direction:column;line-height:1.25}
+.tag{font-size:.78rem;font-weight:600;color:var(--muted)}
+.direct a{color:inherit;font-weight:600}
 nav{display:flex;gap:22px;align-items:center}
 nav a:not(.btn){text-decoration:none;color:var(--muted);font-weight:600}
 nav a:not(.btn):hover{color:var(--ink)}
@@ -77,7 +80,7 @@ section>p{color:var(--muted)}
 <body>
 <div class="wrap">
 <header>
-<a class="logo" href="#top">YeniHayat</a>
+<div class="brand"><a class="logo" href="#top">YeniHayat</a><span class="tag">Üretim Takip ve Raporlama Sistemi</span></div>
 <nav aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl çalışır</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a class="btn alt" href="#iletisim">Teklif al</a></nav>
 </header>
 
@@ -158,6 +161,7 @@ section>p{color:var(--muted)}
 <div class="contact">
 <h2>Fiyat teklifi alın</h2>
 <p>Formu doldurun, firmanıza uygun kurulumu ve fiyatı size iletelim.</p>
+<p class="direct">Doğrudan ulaşabilirsiniz: <a href="tel:+905542356545">0554 235 6545</a> ya da <a href="mailto:rasityenihayat@gmail.com">rasityenihayat@gmail.com</a></p>
 <form id="teklif" novalidate>
 <div class="f2">
 <label>Ad soyad<input name="ad" required autocomplete="name"></label>
@@ -183,11 +187,12 @@ section>p{color:var(--muted)}
 <div><a class="logo" href="#top">YeniHayat</a><br>Üretim takip ve raporlama sistemi</div>
 <nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
 </div>
-<p style="margin-top:20px">© YeniHayat. Tüm hakları saklıdır.</p>
+<p class="direct" style="margin-top:20px"><a href="tel:+905542356545">0554 235 6545</a> &nbsp;|&nbsp; <a href="mailto:rasityenihayat@gmail.com">rasityenihayat@gmail.com</a></p>
+<p>© YeniHayat. Tüm hakları saklıdır.</p>
 </footer>
 </div>
 <script>
-var WA='905000000000',MAIL='info@yenihayat.com';
+var WA='905542356545',MAIL='rasityenihayat@gmail.com';
 var f=document.getElementById('teklif'),msg=document.getElementById('msg');
 f.addEventListener('click',function(e){
  var b=e.target.closest('button[data-via]');if(!b)return;
