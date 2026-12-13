@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>YeniHayat | Üretim Takip Sistemi</title>
+<meta name="claude:search" content="YeniHayat, plastik, metal ve diğer makineli üretim yapan firmalar için Google altyapılı üretim takip sistemi tanıtım sayfası. Ziyaretçi sistemin ne yaptığını görür, örnek patron panosunu inceler ve formu doldurarak teklif ister. Koyu yeşil ve amber renklerle sade bir kurumsal tasarımı vardır. Üretim takip yazılımı, atölye raporlama ve fabrika dijitalleşme sayfalarına benzer.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#f1f4f0;--surface:#fff;--ink:#17211f;--muted:#4c5b57;--brand:#0f3d3e;--brand-ink:#fff;--accent:#e3a82b;--line:#d5ddd8;--ok:#2f8f5b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1716;--surface:#16231f;--ink:#e8efec;--muted:#9fb1ab;--brand:#7fd1c0;--brand-ink:#0b1f1c;--accent:#e9b647;--line:#26382f;--ok:#5fc98e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1716;--surface:#16231f;--ink:#e8efec;--muted:#9fb1ab;--brand:#7fd1c0;--brand-ink:#0b1f1c;--accent:#e9b647;--line:#26382f;--ok:#5fc98e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0 0 .5em;letter-spacing:-.02em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}
+h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:700}
+h3{font-size:1.2rem;font-weight:700}
+p{margin:0 0 1em;max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font:800 1.3rem "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--brand)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);padding:.8em 1.4em;border-radius:6px;font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--line)}
+.hero{display:grid;gap:40px;grid-template-columns:1.1fr 1fr;align-items:center;padding:48px 0 72px}
+.hero p{color:var(--muted);font-size:1.15rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.board{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.board-h{display:flex;justify-content:space-between;font-weight:600;margin-bottom:14px}
+.board-h span{color:var(--ok)}
+.row{margin-bottom:16px}
+.row div:first-child{display:flex;justify-content:space-between;font-size:.95rem}
+.bar{height:10px;background:var(--line);border-radius:5px;margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:5px}
+.bar i.w{background:var(--accent)}
+.chart{display:flex;align-items:flex-end;gap:10px;height:150px;margin-bottom:18px}
+.chart div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;font-size:.8rem;color:var(--muted)}
+.chart i{display:block;width:100%;background:var(--brand);border-radius:4px 4px 0 0}
+.chart i.w{background:var(--accent)}
+.stats{display:flex;gap:24px;border-top:1px solid var(--line);padding-top:14px;font-size:.9rem;color:var(--muted)}
+.stats b{display:block;font:700 1.4rem "Bricolage Grotesque",sans-serif;color:var(--ink)}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card p{margin:0;color:var(--muted)}
+ol{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:16px;max-width:680px}
+ol li{counter-increment:s;display:flex;gap:16px;align-items:flex-start}
+ol li::before{content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#17211f;font:700 1rem "Bricolage Grotesque",sans-serif;display:grid;place-items:center}
+ol li p{margin:0;color:var(--muted)}
+.contact{background:var(--brand);color:var(--brand-ink);border-radius:14px;padding:40px;margin:0 0 48px}
+.contact p{max-width:52ch}
+.contact .btn{background:var(--accent);color:#17211f}
+footer{padding:0 0 32px;color:var(--muted);font-size:.9rem}
+form label{display:block;font-weight:600;margin-bottom:14px;font-size:.95rem}
+form input,form select,form textarea{display:block;width:100%;margin-top:6px;padding:.7em .8em;border-radius:6px;border:2px solid transparent;background:#fff;color:#17211f;font:inherit}
+.f2{display:grid;gap:0 16px;grid-template-columns:1fr 1fr}
+.contact button{border:0;cursor:pointer;font:inherit;font-weight:600}
+.btn.alt2{background:transparent;color:var(--brand-ink);border:2px solid var(--brand-ink)}
+#msg{margin:14px 0 0;min-height:1.4em}
+.brand{display:flex;flex-direction:column;line-height:1.25}
+.tag{font-size:.78rem;font-weight:600;color:var(--muted)}
+.direct a{color:inherit;font-weight:600}
+nav{display:flex;gap:22px;align-items:center}
+nav a:not(.btn){text-decoration:none;color:var(--muted);font-weight:600}
+nav a:not(.btn):hover{color:var(--ink)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin-bottom:12px;max-width:760px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:12px 0 0;color:var(--muted)}
+section>p{color:var(--muted)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding-top:24px}
+.foot nav{gap:18px;flex-wrap:wrap}
+@media (max-width:800px){.hero{grid-template-columns:1fr;padding-top:24px}.grid{grid-template-columns:1fr}.contact{padding:28px 22px}.f2{grid-template-columns:1fr}header nav a:not(.btn){display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand"><a class="logo" href="#top">YeniHayat</a><span class="tag">Üretim Takip ve Raporlama Sistemi</span></div>
+<nav aria-label="Ana menü"><a href="#hizmetler">Hizmetler</a><a href="#nasil">Nasıl çalışır</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a class="btn alt" href="#iletisim">Teklif al</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+<div>
+<h1>Makineleriniz ne üretti, telefonunuzdan görün.</h1>
+<p>YeniHayat, üretim yapan firmaların makine, vardiya, fire ve duruş kayıtlarını Google altyapısında toplar; patrona her gün hazır rapor sunar. Pahalı yazılım ve uzun kurulum gerekmez.</p>
+<div class="cta">
+<a class="btn" href="#iletisim">Teklif alın</a>
+<a class="btn alt" href="#nasil">Nasıl çalışıyor?</a>
+</div>
+</div>
+<div class="board" aria-label="Örnek üretim panosu">
+<div class="board-h"><span>● Canlı</span><span style="color:var(--muted)">Örnek pano</span></div>
+<div class="row"><div><b>Günlük üretim adedi</b><span>Bu hafta</span></div></div>
+<div class="chart" role="img" aria-label="Haftalık üretim grafiği">
+<div><i style="height:68%"></i>Pzt</div>
+<div><i style="height:80%"></i>Sal</div>
+<div><i style="height:74%"></i>Çar</div>
+<div><i style="height:88%"></i>Per</div>
+<div><i class="w" style="height:96%"></i>Cum</div>
+<div><i style="height:52%"></i>Cmt</div>
+</div>
+<div class="stats"><div><b>%2,1</b>Fire</div><div><b>47 dk</b>Duruş</div><div><b>1.670</b>Bugünkü adet</div></div>
+</div>
+</div>
+
+<section id="hizmetler">
+<h2>Patronun ihtiyacı olan üç şey</h2>
+<div class="grid">
+<div class="card"><h3>Anlık üretim takibi</h3><p>Hangi hatta kaç adet üretildi, hedefin neresindesiniz, tek bakışta görün.</p></div>
+<div class="card"><h3>Fire ve duruş kaydı</h3><p>Kaybın nerede ve neden olduğunu kayıt altına alın, tahmine değil veriye dayanın.</p></div>
+<div class="card"><h3>Hazır patron raporu</h3><p>Günlük ve haftalık özet raporlar otomatik hazırlanır, telefondan açılır.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Makinesi olan her üretici için</h2>
+<div class="grid">
+<div class="card"><h3>Plastik üretim</h3><p>Makine bazlı sipariş, adet ve fire takibi ile vardiya raporları.</p></div>
+<div class="card"><h3>Metal ve CNC atölyeleri</h3><p>Tezgâh bazlı üretim, duruş nedenleri ve vardiya raporları.</p></div>
+<div class="card"><h3>Diğer seri üreticiler</h3><p>Tekstil, mobilya, ambalaj ve benzeri makineyle çalışan tüm işletmeler.</p></div>
+</div>
+</section>
+
+<section id="nasil">
+<h2>Kurulum nasıl ilerler?</h2>
+<ol>
+<li><div><h3>Görüşme</h3><p>Üretim akışınızı dinler, hangi verileri takip etmek istediğinizi belirleriz.</p></div></li>
+<li><div><h3>Kurulum</h3><p>Sistemi sizin Google hesabınızda, verileriniz size ait olacak şekilde kurarız.</p></div></li>
+<li><div><h3>Eğitim</h3><p>Çalışanlarınıza kayıt girmeyi, yöneticinize raporu okumayı gösteririz.</p></div></li>
+<li><div><h3>Destek</h3><p>Aylık destekle değişen ihtiyaçlarınıza göre sistemi birlikte geliştiririz.</p></div></li>
+</ol>
+</section>
+
+<section id="hakkimizda">
+<h2>Hakkımızda</h2>
+<p>YeniHayat, üretim yapan işletmelerin makine, vardiya, fire ve duruş verilerini kâğıttan ve dağınık Excel dosyalarından kurtarıp tek bir yerde toplamak için kuruldu.</p>
+<p>Amacımız karmaşık ve pahalı yazılımlar satmak değil. İşletmenizin kendi Google hesabında çalışan, çalışanlarınızın kolayca kullandığı ve yöneticinin telefondan okuyabildiği sade bir sistem kurmak.</p>
+<div class="grid">
+<div class="card"><h3>Sade çözüm</h3><p>Yeni program öğretmek yerine herkesin bildiği araçlar üzerinde çalışırız.</p></div>
+<div class="card"><h3>Veriniz sizde</h3><p>Kayıtlar sizin Google hesabınızda tutulur ve her zaman size aittir.</p></div>
+<div class="card"><h3>Kurulumdan sonra da yanınızda</h3><p>Eğitim veririz, ihtiyaçlarınız değiştikçe sistemi birlikte geliştiririz.</p></div>
+</div>
+</section>
+
+<section id="sss">
+<h2>Sık sorulan sorular</h2>
+<details><summary>Kurulum ne kadar sürer?</summary><p>İşletmenizin yapısına ve takip edilecek verilere göre değişir. İlk görüşmede net bir süre paylaşırız.</p></details>
+<details><summary>Verilerim kimde kalır?</summary><p>Sistem sizin Google hesabınızda kurulur. Veriler size aittir, istediğiniz zaman erişir ve indirebilirsiniz.</p></details>
+<details><summary>Çalışanlarım kullanabilir mi?</summary><p>Kayıt girişi telefondan ya da bilgisayardan basit formlarla yapılır. Çalışanlarınıza kullanım eğitimi veririz.</p></details>
+<details><summary>Fiyat nasıl belirleniyor?</summary><p>Makine sayısına ve istediğiniz raporlara göre belirlenir. Aşağıdaki formu doldurun, size teklif iletelim.</p></details>
+<details><summary>Hangi işletmeler için uygun?</summary><p>Plastik, metal, tekstil, mobilya ve ambalaj gibi makineyle üretim yapan tüm işletmeler için uygundur.</p></details>
+</section>
+
+<section id="iletisim">
+<div class="contact">
+<h2>Fiyat teklifi alın</h2>
+<p>Formu doldurun, firmanıza uygun kurulumu ve fiyatı size iletelim.</p>
+<p class="direct">Doğrudan ulaşabilirsiniz: <a href="tel:+905542356545">0554 235 6545</a> ya da <a href="mailto:rasityenihayat@gmail.com">rasityenihayat@gmail.com</a></p>
+<form id="teklif" novalidate>
+<div class="f2">
+<label>Ad soyad<input name="ad" required autocomplete="name"></label>
+<label>Firma adı<input name="firma" required autocomplete="organization"></label>
+<label>Telefon<input name="tel" type="tel" required autocomplete="tel"></label>
+<label>E-posta<input name="mail" type="email" required autocomplete="email"></label>
+<label>Sektör<select name="sektor"><option>Plastik üretim</option><option>Metal / CNC</option><option>Tekstil / konfeksiyon</option><option>Mobilya / ahşap</option><option>Ambalaj</option><option>Diğer</option></select></label>
+<label>Makine sayısı<input name="makine" inputmode="numeric" placeholder="Örn. 12"></label>
+</div>
+<label>Not (isteğe bağlı)<textarea name="not" rows="3"></textarea></label>
+<div class="cta">
+<button type="button" class="btn" data-via="wa">WhatsApp ile gönder</button>
+<button type="button" class="btn alt2" data-via="mail">E-posta ile gönder</button>
+</div>
+<p id="msg" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="foot">
+<div><a class="logo" href="#top">YeniHayat</a><br>Üretim takip ve raporlama sistemi</div>
+<nav aria-label="Alt menü"><a href="#hizmetler">Hizmetler</a><a href="#hakkimizda">Hakkımızda</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
+</div>
+<p class="direct" style="margin-top:20px"><a href="tel:+905542356545">0554 235 6545</a> &nbsp;|&nbsp; <a href="mailto:rasityenihayat@gmail.com">rasityenihayat@gmail.com</a></p>
+<p>© YeniHayat. Tüm hakları saklıdır.</p>
+</footer>
+</div>
+<script>
+var WA='905542356545',MAIL='rasityenihayat@gmail.com';
+var f=document.getElementById('teklif'),msg=document.getElementById('msg');
+f.addEventListener('click',function(e){
+ var b=e.target.closest('button[data-via]');if(!b)return;
+ if(!f.reportValidity())return;
+ var d=new FormData(f);
+ var t='Merhaba, YeniHayat için fiyat teklifi istiyorum.\n\nAd soyad: '+d.get('ad')+'\nFirma: '+d.get('firma')+'\nTelefon: '+d.get('tel')+'\nE-posta: '+d.get('mail')+'\nSektör: '+d.get('sektor')+'\nMakine sayısı: '+(d.get('makine')||'-')+'\nNot: '+(d.get('not')||'-');
+ var url=b.dataset.via==='wa'?'https://wa.me/'+WA+'?text='+encodeURIComponent(t):'mailto:'+MAIL+'?subject='+encodeURIComponent('YeniHayat teklif talebi')+'&body='+encodeURIComponent(t);
+ window.open(url,'_blank','noopener');
+ msg.textContent='Bilgileriniz hazır mesaja eklendi. Açılan pencereden göndermeniz yeterli.';
+});
+</script>
+</body>
+</html>
